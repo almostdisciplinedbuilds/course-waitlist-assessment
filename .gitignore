@@ -1,0 +1,15 @@
+target/
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+.idea/
+.vscode/
+*.iml
+*.class
+*.swp
+*.swo
+*~
+.env
+.env.*
+.workflow/

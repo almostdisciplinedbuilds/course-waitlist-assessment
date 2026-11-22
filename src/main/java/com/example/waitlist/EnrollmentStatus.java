@@ -1,0 +1,5 @@
+package com.example.waitlist;
+
+public enum EnrollmentStatus {
+    ENROLLED, WAITLISTED, ALREADY_ENROLLED, ALREADY_WAITLISTED, PREREQUISITE_NOT_MET, UNKNOWN_LEARNER, INVALID_REQUEST
+}

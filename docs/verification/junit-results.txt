@@ -1,0 +1,9 @@
+-------------------------------------------------------------------------------
+Test set: com.example.waitlist.CourseRegistrationServiceTest
+-------------------------------------------------------------------------------
+Tests run: 185, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.157 s -- in com.example.waitlist.CourseRegistrationServiceTest
+
+-------------------------------------------------------------------------------
+Test set: com.example.waitlist.DomainValidationTest
+-------------------------------------------------------------------------------
+Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.049 s -- in com.example.waitlist.DomainValidationTest
